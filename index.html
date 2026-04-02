@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Women Safety & Wellness</title>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- App Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fixed Navigation Bar -->
+  <nav class="navbar">
+    <span class="nav-brand">SafeWell</span>
+    <button id="nav-toggle" class="nav-toggle btn" aria-label="Toggle navigation menu">
+      <i class="fas fa-bars"></i>
+    </button>
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#health">Health</a></li>
+      <li><a href="#wellness">Wellness</a></li>
+      <li><a href="#tips">Tips</a></li>
+      <li><a href="#emergency">Emergency</a></li>
+      <li><a href="#map">Live Map</a></li>
+      <li><a href="#emergency-numbers">Helplines</a></li>
+      <li><a href="#chatbot">Chatbot</a></li>
+      <li><a href="#selfdefense">Self-Defense</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <h1>Empowering Women to Live Safely, Boldly, and Well</h1>
+      <p>Your all-in-one companion for safety, wellness, and strength — available whenever you need it.</p>
+      <button class="btn btn-primary" id="hero-cta">
+        <i class="fas fa-shield-halved"></i> Get Emergency Help
+      </button>
+    </div>
+  </section>
+
+  <!-- Physical Health Tips Section -->
+  <section id="health">
+    <div class="section-inner">
+      <h2 class="section-heading">Physical Health Tips</h2>
+      <p class="section-subheading">Simple, actionable habits to keep your body strong and energized.</p>
+      <div class="grid-auto">
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">💧</span>
+          <h3 class="card-title">Stay Hydrated</h3>
+          <p class="card-desc">Drink at least 8 glasses of water daily. Proper hydration boosts energy, skin health, and cognitive function.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">😴</span>
+          <h3 class="card-title">Prioritize Sleep</h3>
+          <p class="card-desc">Aim for 7–9 hours of quality sleep. A consistent bedtime routine improves mood and immune function.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🏃‍♀️</span>
+          <h3 class="card-title">Move Daily</h3>
+          <p class="card-desc">Even a 20-minute walk improves cardiovascular health, reduces stress, and lifts your mood.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🥗</span>
+          <h3 class="card-title">Eat Balanced Meals</h3>
+          <p class="card-desc">Include fruits, vegetables, lean protein, and whole grains in every meal for sustained energy.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🧘‍♀️</span>
+          <h3 class="card-title">Mind Your Posture</h3>
+          <p class="card-desc">Sit and stand tall. Good posture reduces back pain and projects confidence.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🤸‍♀️</span>
+          <h3 class="card-title">Stretch Regularly</h3>
+          <p class="card-desc">Daily stretching improves flexibility, reduces muscle tension, and prevents injury.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Mental Wellness Section -->
+  <section id="wellness">
+    <div class="section-inner">
+      <h2 class="section-heading">Mental Wellness Support</h2>
+      <p class="section-subheading">Tools and techniques to calm your mind and nurture your inner peace.</p>
+
+      <div class="grid-auto" style="margin-bottom:2.5rem">
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🧠</span>
+          <h3 class="card-title">Mindful Moments</h3>
+          <p class="card-desc">Take 5 minutes each day to sit quietly, breathe, and observe your thoughts without judgment.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">📓</span>
+          <h3 class="card-title">Journaling</h3>
+          <p class="card-desc">Writing your thoughts and feelings helps process emotions and gain clarity on what matters most.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🌿</span>
+          <h3 class="card-title">Nature Therapy</h3>
+          <p class="card-desc">Spending time outdoors, even briefly, reduces cortisol levels and restores mental energy.</p>
+        </div>
+
+      </div>
+
+      <!-- Breathing Exercise Component -->
+      <div id="breathing-box" class="glass-card">
+        <h3>Guided Breathing Exercise</h3>
+        <div id="breath-circle"></div>
+        <p id="breath-phase">Ready</p>
+        <p id="breath-timer"></p>
+        <div class="flex-center" style="gap:1rem">
+          <button class="btn btn-teal" id="breath-start"><i class="fas fa-play"></i> Start</button>
+          <button class="btn btn-secondary" id="breath-stop" hidden><i class="fas fa-stop"></i> Stop</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Daily Wellness Tips Generator Section -->
+  <section id="tips">
+    <div class="section-inner text-center">
+      <h2 class="section-heading">Daily Wellness Tip</h2>
+      <p class="section-subheading">A fresh dose of motivation, whenever you need it.</p>
+      <div id="tip-generator" class="glass-card">
+        <p id="tip-display">Click the button below to receive your daily wellness tip.</p>
+        <button class="btn btn-primary" id="tip-btn"><i class="fas fa-lightbulb"></i> Generate Tip</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Safety Section -->
+  <section id="emergency">
+    <div class="section-inner">
+      <h2 class="section-heading">Emergency Safety</h2>
+      <p class="section-subheading">Stay safe with live location sharing, emergency contacts, and instant SOS alerts.</p>
+
+      <!-- SOS Button -->
+      <div class="text-center" style="margin-bottom:2rem">
+        <button id="sos-btn" aria-label="SOS Emergency Button">🆘 SOS</button>
+        <p class="text-muted mt-md" style="font-size:0.875rem">Press in an emergency — calls &amp; messages all your contacts with your location.</p>
+      </div>
+      <div id="sos-alert-banner" class="hidden"></div>
+
+      <!-- SOS Action Modal -->
+      <div id="sos-modal" class="sos-modal hidden" role="dialog" aria-modal="true" aria-labelledby="sos-modal-title">
+        <div class="sos-modal-inner glass-card">
+          <div class="sos-modal-header">
+            <span class="sos-modal-icon">🆘</span>
+            <h3 id="sos-modal-title">SOS Activated</h3>
+            <button class="sos-modal-close btn btn-secondary" id="sos-modal-close" aria-label="Dismiss SOS">✕</button>
+          </div>
+
+          <p id="sos-modal-location" class="sos-modal-location text-muted"></p>
+
+          <div class="sos-countdown-wrap">
+            <p class="sos-countdown-label">Auto-messaging in</p>
+            <span id="sos-countdown" class="sos-countdown">5</span>
+            <p class="sos-countdown-label">seconds</p>
+          </div>
+
+          <div id="sos-contact-actions" class="sos-contact-actions"></div>
+
+          <div class="sos-modal-footer">
+            <button class="btn btn-primary" id="sos-send-all-btn">
+              <i class="fas fa-paper-plane"></i> Send to All Now
+            </button>
+            <button class="btn btn-secondary" id="sos-modal-close-btn">
+              Cancel
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Location Sharing -->
+      <div class="glass-card" style="padding:1.5rem;margin-bottom:1.5rem">
+        <h3><i class="fas fa-location-dot text-teal"></i> Live Location Sharing</h3>
+        <p class="text-muted mt-md">Generate a Google Maps link with your current location to share with trusted contacts.</p>
+        <button class="btn btn-teal mt-lg" id="share-location-btn"><i class="fas fa-map-marker-alt"></i> Share Location</button>
+        <div id="location-result" class="hidden">
+          <a id="location-link" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+          <button class="btn btn-secondary" id="copy-link-btn"><i class="fas fa-copy"></i> Copy Link</button>
+          <span id="copy-confirm" class="hidden">✓ Copied!</span>
+        </div>
+        <p id="location-error" class="hidden"></p>
+      </div>
+
+      <!-- Emergency Contacts -->
+      <div class="glass-card" style="padding:1.5rem">
+        <h3><i class="fas fa-address-book text-teal"></i> Emergency Contacts</h3>
+        <p class="text-muted mt-md">Add trusted contacts who will be notified when you press SOS.</p>
+        <form id="contact-form" class="mt-lg">
+          <input type="text" id="contact-name" placeholder="Contact Name" autocomplete="off" />
+          <input type="tel" id="contact-value" placeholder="Phone Number (e.g. 9876543210)" autocomplete="off" />
+          <button type="submit" class="btn btn-teal"><i class="fas fa-plus"></i> Add</button>
+          <p id="contact-error" class="hidden"></p>
+        </form>
+        <ul id="contact-list"></ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Live Map Section -->
+  <section id="map">
+    <div class="section-inner">
+      <h2 class="section-heading">Live Location Map</h2>
+      <p class="section-subheading">Your current location displayed on Google Maps. Press "Show My Location" to update the map.</p>
+
+      <div class="map-wrapper glass-card">
+        <!-- Default map centered on USA; updates to user location via JS -->
+        <iframe
+          id="map-iframe"
+          title="Live Location Map"
+          width="100%"
+          height="420"
+          style="border:0;border-radius:0.75rem;"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d24000000!2d-98.5795!3d39.8283!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus">
+        </iframe>
+
+        <div class="map-controls">
+          <button class="btn btn-teal" id="show-my-location-btn">
+            <i class="fas fa-crosshairs"></i> Show My Location
+          </button>
+          <span id="map-status" class="map-status"></span>
+        </div>
+
+        <div id="map-coords" class="map-coords hidden">
+          <i class="fas fa-location-dot text-teal"></i>
+          <span id="map-coords-text"></span>
+          <a id="map-open-link" href="#" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+            <i class="fas fa-external-link-alt"></i> Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Numbers Section -->
+  <section id="emergency-numbers">
+    <div class="section-inner">
+      <h2 class="section-heading">Emergency Numbers</h2>
+      <p class="section-subheading">One tap to call. Save these numbers — they could save your life.</p>
+
+      <div class="grid-auto">
+
+        <a href="tel:112" class="emergency-number-card glass-card">
+          <span class="en-icon">🚨</span>
+          <div class="en-body">
+            <h3 class="en-name">National Emergency Number</h3>
+            <p class="en-desc">Police, Fire &amp; Ambulance — all-in-one</p>
+            <span class="en-number">112</span>
+          </div>
+          <span class="en-call-badge"><i class="fas fa-phone"></i> Call</span>
+        </a>
+
+        <a href="tel:1091" class="emergency-number-card glass-card">
+          <span class="en-icon">�</span>
+          <div class="en-body">
+            <h3 class="en-name">Women Helpline</h3>
+            <p class="en-desc">National helpline for women in distress, 24/7</p>
+            <span class="en-number">1091</span>
+          </div>
+          <span class="en-call-badge"><i class="fas fa-phone"></i> Call</span>
+        </a>
+
+        <a href="tel:181" class="emergency-number-card glass-card">
+          <span class="en-icon">🏠</span>
+          <div class="en-body">
+            <h3 class="en-name">Women Helpline (Domestic Abuse)</h3>
+            <p class="en-desc">Support for domestic violence survivors</p>
+            <span class="en-number">181</span>
+          </div>
+          <span class="en-call-badge"><i class="fas fa-phone"></i> Call</span>
+        </a>
+
+        <a href="tel:100" class="emergency-number-card glass-card">
+          <span class="en-icon">🚔</span>
+          <div class="en-body">
+            <h3 class="en-name">Police</h3>
+            <p class="en-desc">Report crime or request police assistance</p>
+            <span class="en-number">100</span>
+          </div>
+          <span class="en-call-badge"><i class="fas fa-phone"></i> Call</span>
+        </a>
+
+        <a href="tel:101" class="emergency-number-card glass-card">
+          <span class="en-icon">🔥</span>
+          <div class="en-body">
+            <h3 class="en-name">Fire Brigade</h3>
+            <p class="en-desc">Fire emergencies and rescue operations</p>
+            <span class="en-number">101</span>
+          </div>
+          <span class="en-call-badge"><i class="fas fa-phone"></i> Call</span>
+        </a>
+
+        <a href="tel:102" class="emergency-number-card glass-card">
+          <span class="en-icon">🚑</span>
+          <div class="en-body">
+            <h3 class="en-name">Ambulance</h3>
+            <p class="en-desc">Medical emergencies and patient transport</p>
+            <span class="en-number">102</span>
+          </div>
+          <span class="en-call-badge"><i class="fas fa-phone"></i> Call</span>
+        </a>
+
+        <a href="tel:1098" class="emergency-number-card glass-card">
+          <span class="en-icon">👶</span>
+          <div class="en-body">
+            <h3 class="en-name">Childline India</h3>
+            <p class="en-desc">Child abuse, trafficking &amp; child protection</p>
+            <span class="en-number">1098</span>
+          </div>
+          <span class="en-call-badge"><i class="fas fa-phone"></i> Call</span>
+        </a>
+
+        <a href="tel:9152987821" class="emergency-number-card glass-card">
+          <span class="en-icon">🧠</span>
+          <div class="en-body">
+            <h3 class="en-name">iCall Mental Health Helpline</h3>
+            <p class="en-desc">Psychological counselling &amp; mental health support</p>
+            <span class="en-number">9152987821</span>
+          </div>
+          <span class="en-call-badge"><i class="fas fa-phone"></i> Call</span>
+        </a>
+
+      </div>
+
+      <p class="text-muted mt-xl" style="font-size:0.875rem;text-align:center;">
+        <i class="fas fa-info-circle text-teal"></i>
+        All numbers are official Indian government &amp; national helplines. Available across India.
+      </p>
+    </div>
+  </section>
+
+  <!-- AI Chatbot Section -->
+  <section id="chatbot">
+    <div class="section-inner">
+      <h2 class="section-heading">AI Wellness Companion</h2>
+      <p class="section-subheading">Ask me anything about safety, wellness, or just talk — I'm here for you.</p>
+      <div class="glass-card" style="max-width:680px;margin-inline:auto;overflow:hidden">
+        <div id="chat-window"></div>
+        <div id="typing-indicator" class="hidden">
+          <span></span><span></span><span></span>
+        </div>
+        <form id="chat-form">
+          <input type="text" id="chat-input" placeholder="Type a message..." autocomplete="off" />
+          <button type="submit" class="btn btn-teal"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Self-Defense Tips Section -->
+  <section id="selfdefense">
+    <div class="section-inner">
+      <h2 class="section-heading">Self-Defense Tips</h2>
+      <p class="section-subheading">Quick, practical techniques to help you stay aware and protected.</p>
+      <div class="grid-auto">
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🎯</span>
+          <h3 class="card-title">Stay Aware</h3>
+          <p class="card-desc">Always be conscious of your surroundings. Avoid distractions like phones in unfamiliar areas.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">📢</span>
+          <h3 class="card-title">Use Your Voice</h3>
+          <p class="card-desc">Shout "FIRE!" or "HELP!" loudly to attract attention. Your voice is your first line of defense.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🏃‍♀️</span>
+          <h3 class="card-title">Trust Your Instincts</h3>
+          <p class="card-desc">If something feels wrong, leave immediately. Your gut feeling is a powerful safety tool.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🔑</span>
+          <h3 class="card-title">Keys as Defense</h3>
+          <p class="card-desc">Hold your keys between your fingers as a deterrent. Aim for sensitive areas if threatened.</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">📱</span>
+          <h3 class="card-title">Share Your Location</h3>
+          <p class="card-desc">Always tell someone where you're going and when to expect you back.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Resource Links Section -->
+  <section id="resources">
+    <div class="section-inner">
+      <h2 class="section-heading">Help &amp; Resources</h2>
+      <p class="section-subheading">Helplines, support groups, and organizations ready to help 24/7.</p>
+      <div class="grid-auto">
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🆘</span>
+          <h3 class="card-title">National Emergency</h3>
+          <p class="card-desc">Call 911 immediately for police, fire, or medical emergencies. Available 24/7 nationwide.</p>
+          <p class="mt-md"><strong class="text-teal">Phone:</strong> <a href="tel:911">911</a></p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">📞</span>
+          <h3 class="card-title">National Domestic Violence Hotline</h3>
+          <p class="card-desc">Confidential support for survivors of domestic violence. Call or text 24/7.</p>
+          <p class="mt-md"><a href="https://www.thehotline.org" target="_blank" rel="noopener">thehotline.org</a></p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🤝</span>
+          <h3 class="card-title">RAINN</h3>
+          <p class="card-desc">Rape, Abuse &amp; Incest National Network. Free, confidential support from trained staff.</p>
+          <p class="mt-md"><a href="https://www.rainn.org" target="_blank" rel="noopener">rainn.org</a></p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">💜</span>
+          <h3 class="card-title">Crisis Text Line</h3>
+          <p class="card-desc">Free, 24/7 crisis counseling via text message.</p>
+          <p class="mt-md"><strong class="text-teal">Phone:</strong> Text HOME to 741741</p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🌐</span>
+          <h3 class="card-title">Safe Horizon</h3>
+          <p class="card-desc">Support for victims of violence, abuse, and trauma in New York and beyond.</p>
+          <p class="mt-md"><a href="https://www.safehorizon.org" target="_blank" rel="noopener">safehorizon.org</a></p>
+        </div>
+
+        <div class="tip-card glass-card">
+          <span class="card-icon">🧠</span>
+          <h3 class="card-title">NAMI Helpline</h3>
+          <p class="card-desc">National Alliance on Mental Illness. Call 1-800-950-6264 for mental health support.</p>
+          <p class="mt-md"><strong class="text-teal">Phone:</strong> <a href="tel:18009506264">1-800-950-6264</a></p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Help Section -->
+  <section id="contact">
+    <div class="section-inner text-center">
+      <h2 class="section-heading">Contact &amp; Help</h2>
+      <p class="section-subheading">Need support? Reach out — you are never alone.</p>
+      <div class="glass-card" style="max-width:560px;margin-inline:auto;padding:2rem">
+        <p>For immediate emergencies, call <strong style="color:var(--teal-light)">911</strong>.</p>
+        <p class="mt-md">For app support or feedback, email us at <a href="mailto:support@safewell.app">support@safewell.app</a>.</p>
+        <p class="mt-md">You can also reach the National Crisis Hotline by calling or texting <strong style="color:var(--teal-light)">988</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SafeWell — Women Safety &amp; Wellness App. Made with care for every woman's safety and wellbeing.</p>
+  </footer>
+
+  <!-- App Script -->
+  <script src="app.js"></script>
+</body>
+</html>
